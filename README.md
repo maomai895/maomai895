@@ -14,4 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![I love this, I made this myself!](content://media/external/images/media/1000020108)
+![I love this, I made this myself!](<img width="2048" height="2048" alt="1000020108" src="https://github.com/user-attachments/assets/c41b8fe0-cb48-42da-818e-77b531245f82" />
+)
+![This is my OC!](<img width="4096" height="4096" alt="1000018422" src="https://github.com/user-attachments/assets/4fb022d6-bef2-41f7-aa80-d94493eef761" />
+)
+![Cute Hernando:3](<img width="759" height="870" alt="1000018666" src="https://github.com/user-attachments/assets/ec1113d2-ad5d-4236-a5ea-df84639b4fbd" />
+)
